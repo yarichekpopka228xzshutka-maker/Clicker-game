@@ -1,0 +1,54 @@
+<section id="menu-screen" class="screen active">
+  <h1>🔥 Кликер</h1>
+  <button class="btn" onclick="openGame()">Играть</button>
+  <button class="btn" onclick="openSettings()">Настройки</button>
+</section>
+
+<section id="game-screen" class="screen">
+  <header>
+    <h2>Уровень: <span id="level">1</span></h2>
+    <button class="small-btn" onclick="openMenu()">Меню</button>
+  </header>
+
+  <main class="game-area">
+    <div id="click-container">
+      <button id="click-btn">Клик!</button>
+      <div id="click-particles"></div>
+    </div>
+
+    <div class="stats-box">
+      <p id="score">Очки: 0</p>
+      <p id="power">Сила клика: 1</p>
+    </div>
+
+    <div id="shop">
+      <h3>Магазин</h3>
+
+      <div class="shop-item">
+        <span>+1 к силе клика</span>
+        <button onclick="buyPower()" id="buy-power-btn">Купить (10)</button>
+      </div>
+
+      <div class="shop-item">
+        <span>Автокликер 1 lvl</span>
+        <button onclick="buyAuto1()" id="buy-auto1-btn">Купить (50)</button>
+      </div>
+
+      <div class="shop-item">
+        <span>Автокликер 2 lvl</span>
+        <button onclick="buyAuto2()" id="buy-auto2-btn">Купить (500)</button>
+      </div>
+    </div>
+  </main>
+</section>
+
+<section id="settings-screen" class="screen">
+  <h2>Настройки</h2>
+
+  <div class="setting">
+    <span>Звук:</span>
+    <button id="sound-btn" class="btn small-btn" onclick="toggleSound()">Вкл/Выкл</button>
+  </div>
+
+  <button class="btn" onclick="openMenu()">Назад</button>
+</section>
